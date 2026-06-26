@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="吳奎縉 的個人電子名片與作品介紹" />
+    <title>吳奎縉 | Personal Card</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  </head>
+  <body data-theme="dark">
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="noise" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a href="#home" class="brand">KUIJIN<span>.</span></a>
+      <div class="topbar-actions">
+        <button id="langToggle" class="ghost-btn" type="button" data-lang-toggle>EN</button>
+        <button id="themeToggle" class="ghost-btn" type="button" data-theme-toggle>
+          <span class="icon" aria-hidden="true">☾</span>
+          <span data-i18n="themeLabel">深色模式</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero container">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="heroEyebrow">實踐者 × 沉著思考者 × 先行者</p>
+          <h1 data-i18n="heroName">吳奎縉</h1>
+          <div class="role-row">
+            <span class="label-pill" data-i18n="heroTag">音樂與運動是我的節奏來源</span>
+            <span id="roleText" class="role-text">自律 × 積極 × 開朗</span>
+          </div>
+          <p class="hero-intro" data-i18n="heroIntro">
+            我畢業於建國中學，目前是一位台北醫學大學的學生，就讀藥學系臨床藥學組。我的興趣是音樂和運動，假日有時間的時候也喜歡追劇。
+          </p>
+          <div class="hero-actions">
+            <a href="#about" class="btn btn-primary" data-i18n="heroPrimary">探索我的故事</a>
+            <a href="#contact" class="btn btn-secondary" data-i18n="heroSecondary">聯繫我</a>
+          </div>
+          <div class="box" a="b">
+            <span class="box-title">Music & Sport</span>
+            <p>節奏、熱血與創意，構成我日常的核心力量。</p>
+          </div>
+          <div class="stats-grid">
+            <article class="stat-card reveal">
+              <strong>12+</strong>
+              <span data-i18n="stat1">跨國概念案</span>
+            </article>
+            <article class="stat-card reveal">
+              <strong>93%</strong>
+              <span data-i18n="stat2">客戶回訪率</span>
+            </article>
+            <article class="stat-card reveal">
+              <strong>∞</strong>
+              <span data-i18n="stat3">咖啡與靈感</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="orb orb-a"></div>
+          <div class="orb orb-b"></div>
+          <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=900&q=80" alt="吳奎縉 portrait" />
+          <div class="floating-card">
+            <p class="floating-label" data-i18n="floatingLabel"></p>
+            <h3 data-i18n="floatingTitle">把節奏與熱血帶進生活每一刻</h3>
+          </div>
+        </div>
+      </section>
+
+      <section class="marquee" aria-label="Highlights">
+        <div class="marquee-track">
+          <span data-i18n="marquee1">星際動畫 × 互動品牌 × 量子咖啡 × 夜間工作流</span>
+          <span data-i18n="marquee2">光影研究 × UI 魔法 × 低調鋼琴 × 霧氣城市</span>
+        </div>
+      </section>
+
+      <section id="about" class="container section-block">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-i18n="aboutEyebrow">關於我</p>
+          <h2 data-i18n="aboutTitle">我把日常變成可被記住的現象。</h2>
+          <p data-i18n="aboutText">
+            從 2018 年起，我在品牌、產品與空間設計之間穿梭，打造出兼具情緒與功能的感官層級。我的作品常常像一段有節奏的旅程，能從第一眼吸引人，進而讓人想停留更久。
+          </p>
+        </div>
+
+        <div class="timeline-grid">
+          <article class="timeline-card reveal">
+            <span class="timeline-year">2018</span>
+            <h3 data-i18n="milestone1Title">在海邊工作室啟程</h3>
+            <p data-i18n="milestone1Text">創造了第一個以光影為核心的品牌故事系統，讓一間小型甜點店在短短三週內爆紅。</p>
+          </article>
+          <article class="timeline-card reveal">
+            <span class="timeline-year">2021</span>
+            <h3 data-i18n="milestone2Title">跨界加入 AI 產品設計</h3>
+            <p data-i18n="milestone2Text">協助啟動一支會說話的數位助手，讓複雜流程變成像聊天一樣自然的介面。</p>
+          </article>
+          <article class="timeline-card reveal">
+            <span class="timeline-year">2025</span>
+            <h3 data-i18n="milestone3Title">打造城市中的夢境節點</h3>
+            <p data-i18n="milestone3Text">將展覽、空間與互動裝置串成一個能讓人停下腳步的沉浸場景。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="showcase" class="container section-block">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-i18n="showcaseEyebrow">作品集</p>
+          <h2 data-i18n="showcaseTitle">一點點未來感，一點點俐落手感。</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card reveal">
+            <h3 data-i18n="project1Title">月光行動品牌</h3>
+            <p data-i18n="project1Text">為夜間出行品牌打造出一套像流星劃過天空的可視化系統。</p>
+            <div class="chip-row">
+              <span class="chip">Motion</span>
+              <span class="chip">Branding</span>
+              <span class="chip">UI</span>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <h3 data-i18n="project2Title">雲端夢境展</h3>
+            <p data-i18n="project2Text">把投影、聲音與數據變成一場可互動的迷霧城市漫遊。</p>
+            <div class="chip-row">
+              <span class="chip">Spatial</span>
+              <span class="chip">Audio</span>
+              <span class="chip">Story</span>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <h3 data-i18n="project3Title">星際工作室網站</h3>
+            <p data-i18n="project3Text">以混合式動畫讓頁面像一台全新發表的筆電一樣，帶著光澤與節奏。</p>
+            <div class="chip-row">
+              <span class="chip">Web</span>
+              <span class="chip">GSAP</span>
+              <span class="chip">CSS</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="container section-block contact-section">
+        <div class="contact-card reveal">
+          <p class="eyebrow" data-i18n="contactEyebrow">聯絡我</p>
+          <h2 data-i18n="contactTitle">若你也喜歡把平凡的日子變得有點不可思議，歡迎聯絡。</h2>
+          <p class="contact-text" data-i18n="contactText">我常在夜晚整理靈感，白天把想法落成可被看見的東西。你可以透過以下社群或電子郵件找到我。</p>
+          <div class="social-list">
+            <a href="https://www.instagram.com" target="_blank" rel="noreferrer">Instagram</a>
+            <a href="https://dribbble.com" target="_blank" rel="noreferrer">Dribbble</a>
+            <a href="https://x.com" target="_blank" rel="noreferrer">X / Twitter</a>
+            <a href="mailto:hello@aurelia-lin.dev">hello@aurelia-lin.dev</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
